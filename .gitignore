@@ -1,0 +1,16 @@
+# Build artifacts
+bin/
+obj/
+packages/
+.vs/
+*.user
+*.suo
+*.pdb
+*.log
+*.zip
+*.bak
+
+# Local runtime config / backups
+Config_Data.Dat
+backup_orig/
+patched/
